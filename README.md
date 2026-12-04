@@ -15,3 +15,7 @@ Código Arduino de um desidratador com hotend 24 V acionado por relé.
 O código está disponível para leitura e cópia no arquivo [`desidratador.ino`](desidratador.ino). Visitantes podem visualizar e copiar o conteúdo; a edição do repositório original permanece restrita ao proprietário e aos colaboradores autorizados.
 
 > Atenção: faça a montagem elétrica com supervisão e confirme as ligações, tensões e limites de segurança antes de usar o equipamento.
+
+## Placar do Desafio Prático (TBR 2026)
+
+Placar e cronômetro de treino da equipe Border Eagles, com relatório do treino do dia para imprimir: pasta [`placar/`](placar/). Com o GitHub Pages ativado, abre em https://prof-diego-prado.github.io/robotica_roosevelt/placar/
